@@ -1,0 +1,16 @@
+schema: spec-driven
+githubCopilot:
+  cloudAgent: true
+
+context: |
+  This repository is a demonstration application, not a production authentication system.
+  Keep its OpenSpec changes and workflows independent of the framework and other repositories.
+  Production release evidence requires testing the actual deployable image against the exact locked framework candidate and scanning high and critical vulnerabilities, including unfixed findings, unless an accountable exception is approved.
+  Treat framework security and consumer compatibility as explicit migration work; do not assume REST middleware authorizes MCP tools.
+
+rules:
+  specs:
+    - Describe the effect of DTO changes on REST, generated TypeScript and MCP where applicable.
+    - Distinguish demonstration credentials from production authentication.
+  tasks:
+    - Include focused native assertion tests and run composer ci when the required environment is available.

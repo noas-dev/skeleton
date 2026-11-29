@@ -1,0 +1,111 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "e23d67fa00689fd189ad1eae891c6bd7",
+    "packages": [
+        {
+            "name": "noas/framework",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/noas-dev/framework.git",
+                "reference": "46ad52d433a1c37ff4a807cdc326c371e6068925"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/noas-dev/framework/zipball/46ad52d433a1c37ff4a807cdc326c371e6068925",
+                "reference": "46ad52d433a1c37ff4a807cdc326c371e6068925",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "ext-mbstring": "*",
+                "php": "^8.4"
+            },
+            "suggest": {
+                "ext-apcu": "Required for high-speed in-memory rate limiting under FrankenPHP worker mode.",
+                "ext-pdo": "Recommended for lightweight, zero-ORM database queries with automatic OpenTelemetry tracing."
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Noas\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "The zero-magic, API-first PHP 8.4+ micro-framework built for FrankenPHP, TypeScript, and MCP.",
+            "homepage": "https://github.com",
+            "keywords": [
+                "api",
+                "framework",
+                "frankenphp",
+                "mcp",
+                "micro-framework",
+                "opentelemetry",
+                "php84",
+                "typescript"
+            ],
+            "support": {
+                "issues": "https://github.com/noas-dev/framework/issues",
+                "source": "https://github.com/noas-dev/framework/tree/v0.1.0"
+            },
+            "time": "2026-11-29T00:26:32+00:00",
+            "published-time": "2026-11-29T00:47:20+00:00"
+        },
+        {
+            "name": "noas/openapi",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/noas-dev/openapi.git",
+                "reference": "47ab40f8f88fe47ec5c266c3ad4f5d793737538a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/noas-dev/openapi/zipball/47ab40f8f88fe47ec5c266c3ad4f5d793737538a",
+                "reference": "47ab40f8f88fe47ec5c266c3ad4f5d793737538a",
+                "shasum": ""
+            },
+            "require": {
+                "noas/framework": "^0.1",
+                "php": "^8.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Noas\\OpenApi\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Zero-dependency OpenAPI 3.1 specification generator for Noas.",
+            "support": {
+                "issues": "https://github.com/noas-dev/openapi/issues",
+                "source": "https://github.com/noas-dev/openapi/tree/v0.1.0"
+            },
+            "time": "2026-11-29T01:16:45+00:00",
+            "published-time": "2026-11-29T01:19:34+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.4",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
+}

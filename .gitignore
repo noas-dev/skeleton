@@ -1,0 +1,15 @@
+# Composer
+/vendor/
+
+# Local environment and runtime database files
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor and operating system files
+.idea/
+.DS_Store
+Thumbs.db
